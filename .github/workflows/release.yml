@@ -1,4 +1,4 @@
-# Draft: runs in the public Ironstone-Foundry/spoolroom-tsnet repo, where
+# Draft: runs in the public Strandango/spoolroom-tsnet repo, where
 # Actions on standard runners are free.
 #
 # Two jobs so that no write permission is held while third-party code

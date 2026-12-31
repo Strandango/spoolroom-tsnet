@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/proto"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/status"
+	"github.com/Strandango/spoolroom-tsnet/internal/proto"
+	"github.com/Strandango/spoolroom-tsnet/internal/status"
 )
 
 func TestStartPausedDefersStart(t *testing.T) {

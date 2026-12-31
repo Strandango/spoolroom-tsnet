@@ -17,8 +17,8 @@ import (
 	"tailscale.com/tsnet"
 	"tailscale.com/types/logger"
 
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/control"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/proxy"
+	"github.com/Strandango/spoolroom-tsnet/internal/control"
+	"github.com/Strandango/spoolroom-tsnet/internal/proxy"
 )
 
 // Options configure the embedded node.

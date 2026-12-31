@@ -1,4 +1,4 @@
-module github.com/Ironstone-Foundry/spoolroom-tsnet
+module github.com/Strandango/spoolroom-tsnet
 
 go 1.27.5
 

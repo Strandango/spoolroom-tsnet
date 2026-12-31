@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/proto"
+	"github.com/Strandango/spoolroom-tsnet/internal/proto"
 )
 
 // Backend states as reported by ipnstate.Status.BackendState.

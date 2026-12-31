@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/proxy"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/status"
+	"github.com/Strandango/spoolroom-tsnet/internal/proxy"
+	"github.com/Strandango/spoolroom-tsnet/internal/status"
 )
 
 // fakeNode is an in-memory Node. Tests mutate st and poke changes.

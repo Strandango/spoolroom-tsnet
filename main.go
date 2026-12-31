@@ -22,11 +22,11 @@ import (
 	"tailscale.com/logtail"
 	tsversion "tailscale.com/version"
 
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/control"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/node"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/proto"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/proxy"
-	"github.com/Ironstone-Foundry/spoolroom-tsnet/internal/statedir"
+	"github.com/Strandango/spoolroom-tsnet/internal/control"
+	"github.com/Strandango/spoolroom-tsnet/internal/node"
+	"github.com/Strandango/spoolroom-tsnet/internal/proto"
+	"github.com/Strandango/spoolroom-tsnet/internal/proxy"
+	"github.com/Strandango/spoolroom-tsnet/internal/statedir"
 )
 
 const defaultControl = "https://controlplane.tailscale.com"

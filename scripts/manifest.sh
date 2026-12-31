@@ -8,7 +8,7 @@ OUT="${OUT:-dist}"
 VERSION="${VERSION:-$(tr -d '[:space:]' < VERSION)}"
 TS="$(go list -m -f '{{.Version}}' tailscale.com)"
 GOV="$(go env GOVERSION)"
-base="https://github.com/Ironstone-Foundry/spoolroom-tsnet/releases/download/v${VERSION}"
+base="https://github.com/Strandango/spoolroom-tsnet/releases/download/v${VERSION}"
 
 sha() { shasum -a 256 "$1" | cut -d' ' -f1; }
 size() { wc -c < "$1" | tr -d ' '; }
